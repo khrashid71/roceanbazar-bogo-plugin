@@ -22,8 +22,8 @@ function rb_bogo_add_admin_menu() {
 		'woocommerce',
 		__( 'BOGO Discounts', 'rb-bogo' ),
 		__( 'BOGO Discounts', 'rb-bogo' ),
-		//'manage_woocommerce',
-		'read',
+		'manage_woocommerce',
+		//'read',
 		'rb-bogo-settings',
 		'rb_bogo_settings_page_html'
 	);

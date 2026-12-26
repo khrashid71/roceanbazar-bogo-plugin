@@ -82,6 +82,6 @@ Initial release with wp-admin settings page, input sanitization, B2G1 Free, and 
 
 Author
 
-Kazi Harunar Rashid — Senior QA Engineer & WordPress/WooCommerce Developer
+Kazi Harunar Rashid — QA-Driven WordPress Developer & Senior QA Consultant
 • Portfolio & Consulting: roceanit.com
 • Demo Store: RoceanBazar (roceanbazar.com)
